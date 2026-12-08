@@ -1,0 +1,25 @@
+Timbre: sound controls and effects for your Mac, with an iPhone remote
+
+Needs macOS 26 or later.
+
+1. Drag "Timbre" onto the Applications folder in this window.
+2. Open Timbre from Applications. macOS asks once whether to open an app
+   downloaded from the internet: click "Open".
+3. Click "Allow" when Timbre asks for Bluetooth. It finds Sony WH-1000XM6
+   and WH-1000XM5 headphones and AirPods by itself, and works with your
+   Mac's own speakers too.
+4. For Bass, Reverb, Pitch and Spatial, allow audio recording when asked.
+   Timbre only processes the sound live; nothing is recorded or saved.
+
+Music sites in Safari: in Timbre, choose ⋯ → Turn On Timbre for Safari…,
+tick Timbre in Safari's Extensions settings, then allow it on the sites
+you use.
+
+There is also a Timbre icon in your menu bar for quick controls.
+
+If Sony headphones don't answer: close Sony's Sound Connect app on your
+phone (the headphones accept one controller at a time).
+
+Sony and WH-1000X are trademarks of Sony Group Corporation. AirPods, Mac
+and Safari are trademarks of Apple Inc. Timbre is not affiliated with or
+endorsed by Sony or Apple.

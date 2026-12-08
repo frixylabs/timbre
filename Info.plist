@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0"><dict>
+<key>CFBundleIconFile</key><string>AppIcon</string>
+<key>CFBundleIconName</key><string>AppIcon</string>
+<key>CFBundleExecutable</key><string>Timbre</string>
+<key>CFBundleIdentifier</key><string>app.timbre.mac</string>
+<key>CFBundleName</key><string>Timbre</string>
+<key>CFBundleDisplayName</key><string>Timbre</string>
+<key>CFBundlePackageType</key><string>APPL</string>
+<key>CFBundleShortVersionString</key><string>1.0.0</string>
+<key>CFBundleVersion</key><string>1</string>
+<key>NSHumanReadableCopyright</key><string>© Timbre contributors. Not affiliated with Sony or Apple.</string>
+<key>LSMinimumSystemVersion</key><string>26.0</string>
+<key>NSAppleEventsUsageDescription</key><string>Timbre shows what Music or Spotify is playing and lets you play, pause, skip and seek from its window and your iPhone.</string>
+<key>NSAudioCaptureUsageDescription</key><string>Timbre processes the sound your Mac plays to your headphones to add bass, reverb, pitch and spatial sound. Nothing is recorded or saved.</string>
+<key>NSBluetoothAlwaysUsageDescription</key><string>Timbre connects to your Sony WH-1000XM6 or WH-1000XM5 to show battery and control noise cancelling, ambient sound, volume and the equalizer, and to AirPods to show their battery.</string>
+<key>NSBluetoothPeripheralUsageDescription</key><string>Timbre connects to your Sony WH-1000XM6 or WH-1000XM5 to control their settings.</string>
+<key>NSHighResolutionCapable</key><true/>
+<key>NSLocalNetworkUsageDescription</key><string>Timbre’s iPhone Remote lets your paired iPhone find this Mac on your network and control Timbre.</string>
+<key>NSBonjourServices</key><array><string>_timbre._tcp</string></array>
+</dict></plist>

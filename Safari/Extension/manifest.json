@@ -1,0 +1,119 @@
+{
+  "manifest_version": 3,
+  "name": "Timbre for Safari",
+  "version": "1.2",
+  "description": "Shows what's playing on music and video sites in Timbre's player, with play, pause, skip and seek.",
+  "icons": {
+    "48": "images/icon-48.png",
+    "96": "images/icon-96.png",
+    "128": "images/icon-128.png",
+    "256": "images/icon-256.png",
+    "512": "images/icon-512.png"
+  },
+  "permissions": [
+    "nativeMessaging",
+    "scripting"
+  ],
+  "host_permissions": [
+    "https://music.youtube.com/*",
+    "https://www.youtube.com/*",
+    "https://m.youtube.com/*",
+    "https://open.spotify.com/*",
+    "https://soundcloud.com/*",
+    "https://music.apple.com/*",
+    "https://www.deezer.com/*",
+    "https://listen.tidal.com/*",
+    "https://tidal.com/*",
+    "https://music.amazon.com/*",
+    "https://music.amazon.co.uk/*",
+    "https://music.amazon.de/*",
+    "https://music.amazon.fr/*",
+    "https://music.amazon.it/*",
+    "https://music.amazon.es/*",
+    "https://music.amazon.ca/*",
+    "https://music.amazon.com.au/*",
+    "https://music.amazon.co.jp/*",
+    "https://music.amazon.in/*",
+    "https://*.bandcamp.com/*",
+    "https://play.anghami.com/*",
+    "https://play.qobuz.com/*",
+    "https://www.pandora.com/*",
+    "https://audiomack.com/*",
+    "https://www.mixcloud.com/*"
+  ],
+  "background": {
+    "scripts": [
+      "background.js"
+    ],
+    "persistent": false
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://music.youtube.com/*",
+        "https://www.youtube.com/*",
+        "https://m.youtube.com/*",
+        "https://open.spotify.com/*",
+        "https://soundcloud.com/*",
+        "https://music.apple.com/*",
+        "https://www.deezer.com/*",
+        "https://listen.tidal.com/*",
+        "https://tidal.com/*",
+        "https://music.amazon.com/*",
+        "https://music.amazon.co.uk/*",
+        "https://music.amazon.de/*",
+        "https://music.amazon.fr/*",
+        "https://music.amazon.it/*",
+        "https://music.amazon.es/*",
+        "https://music.amazon.ca/*",
+        "https://music.amazon.com.au/*",
+        "https://music.amazon.co.jp/*",
+        "https://music.amazon.in/*",
+        "https://*.bandcamp.com/*",
+        "https://play.anghami.com/*",
+        "https://play.qobuz.com/*",
+        "https://www.pandora.com/*",
+        "https://audiomack.com/*",
+        "https://www.mixcloud.com/*"
+      ],
+      "js": [
+        "page.js"
+      ],
+      "run_at": "document_start",
+      "world": "MAIN"
+    },
+    {
+      "matches": [
+        "https://music.youtube.com/*",
+        "https://www.youtube.com/*",
+        "https://m.youtube.com/*",
+        "https://open.spotify.com/*",
+        "https://soundcloud.com/*",
+        "https://music.apple.com/*",
+        "https://www.deezer.com/*",
+        "https://listen.tidal.com/*",
+        "https://tidal.com/*",
+        "https://music.amazon.com/*",
+        "https://music.amazon.co.uk/*",
+        "https://music.amazon.de/*",
+        "https://music.amazon.fr/*",
+        "https://music.amazon.it/*",
+        "https://music.amazon.es/*",
+        "https://music.amazon.ca/*",
+        "https://music.amazon.com.au/*",
+        "https://music.amazon.co.jp/*",
+        "https://music.amazon.in/*",
+        "https://*.bandcamp.com/*",
+        "https://play.anghami.com/*",
+        "https://play.qobuz.com/*",
+        "https://www.pandora.com/*",
+        "https://audiomack.com/*",
+        "https://www.mixcloud.com/*"
+      ],
+      "js": [
+        "content.js"
+      ],
+      "run_at": "document_start"
+    }
+  ]
+}

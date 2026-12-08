@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<!-- Hardened runtime exceptions (Developer ID build). -->
+	<!-- Now-playing bar: asks Music and Spotify what's playing and sends play, pause, skip and seek. -->
+	<key>com.apple.security.automation.apple-events</key>
+	<true/>
+	<!-- Effects: the system-audio tap reaches Timbre as Core Audio input of its private aggregate device. -->
+	<key>com.apple.security.device.audio-input</key>
+	<true/>
+</dict>
+</plist>

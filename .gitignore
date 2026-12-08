@@ -1,0 +1,14 @@
+# Build output and caches
+.build/
+dist/
+*.app
+*.dmg
+*.zip
+# macOS
+.DS_Store
+# Editors
+.swiftpm/
+*.xcodeproj/
+# …except the iPhone remote's project, which is part of the source.
+!iOS/TimbreRemote.xcodeproj/
+xcuserdata/

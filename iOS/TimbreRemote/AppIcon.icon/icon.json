@@ -1,0 +1,24 @@
+{
+  "fill" : {
+    "automatic-gradient" : "extended-srgb:0.95686,0.92941,0.87451,1.00000"
+  },
+  "groups" : [
+    {
+      "layers" : [
+        { "image-name" : "headphones.png", "name" : "headphones" }
+      ],
+      "shadow" : { "kind" : "neutral", "opacity" : 0.45 },
+      "translucency" : { "enabled" : false, "value" : 0 }
+    },
+    {
+      "layers" : [
+        { "image-name" : "waves.png", "name" : "waves", "glass" : false }
+      ],
+      "shadow" : { "kind" : "neutral", "opacity" : 0.25 },
+      "translucency" : { "enabled" : false, "value" : 0 }
+    }
+  ],
+  "supported-platforms" : {
+    "squares" : "shared"
+  }
+}

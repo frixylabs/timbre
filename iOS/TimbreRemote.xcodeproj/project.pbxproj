@@ -1,0 +1,436 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+		7F7FBD5053D2119CE8BA3C5C = {isa = PBXBuildFile; productRef = E3649F42CA6FA407E39201E9; };
+		2AB6350DE5851385DEF297B0 = {isa = PBXBuildFile; productRef = B1A648F5A9008B6CA2A24AA8; };
+		41F5C8E0CE85445D28FBFD40 = {isa = PBXBuildFile; productRef = 226C2B63C0697F673D552264; };
+		F59E6B34F07A4DC2B26C7827 = {isa = PBXBuildFile; productRef = C5F53406752BE2E9BA82D4A4; };
+		05282441590058917EFA8134 = {isa = PBXBuildFile; fileRef = 664567B4A38D7B35FF1B055A; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		D6DEE4CC93F3AD797018CC3F = {
+			isa = PBXContainerItemProxy;
+			containerPortal = ED7D56A17EBD6C7FF5558A20;
+			proxyType = 1;
+			remoteGlobalIDString = D9D2683DB9825647F536EBC2;
+			remoteInfo = TimbreWidgets;
+		};
+		2D2605724B353A424B22B6DB /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				05282441590058917EFA8134,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E6A06CE1D8E4EB9A6A04CB52 = {
+			isa = PBXContainerItemProxy;
+			containerPortal = ED7D56A17EBD6C7FF5558A20;
+			proxyType = 1;
+			remoteGlobalIDString = 636AF0BAE64FA8ED2856517D;
+			remoteInfo = TimbreRemote;
+		};
+		31B692576F2A6C0FFB19150F = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = TimbreRemoteUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		0832C0A3D4929451BF65488B = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = TimbreRemote.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		664567B4A38D7B35FF1B055A = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = TimbreWidgets.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		91FFDA94B76B7B8C8F604502 = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		CF382FBC75EA771C65297A45 = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = "TimbreWidgets-Info.plist"; sourceTree = "<group>"; };
+		69CCF34A53E209976C21403B = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = TimbreRemote.entitlements; sourceTree = "<group>"; };
+		8B707FB3D4E7AEAAE4763AEC = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = TimbreWidgets.entitlements; sourceTree = "<group>"; };
+		8458E6079FA2580BE87AB0F1 = {isa = PBXFileSystemSynchronizedRootGroup; path = TimbreRemote; sourceTree = "<group>"; };
+		4A72E408BFF162FE5AA12E8A = {isa = PBXFileSystemSynchronizedRootGroup; path = TimbreWidgets; sourceTree = "<group>"; };
+		D3FBAECBB4D2EC0C8AA55E53 = {isa = PBXFileSystemSynchronizedRootGroup; path = TimbreRemoteUITests; sourceTree = "<group>"; };
+		6214445FB6A4226C119BCFEB = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				7F7FBD5053D2119CE8BA3C5C,
+				2AB6350DE5851385DEF297B0,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B85EC28886DB060944EC98C7 = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				41F5C8E0CE85445D28FBFD40,
+				F59E6B34F07A4DC2B26C7827,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D40D9BD5077DDCF203029425 = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D430C315A95A126668BABDE2 = {
+			isa = PBXGroup;
+			children = (
+				8458E6079FA2580BE87AB0F1,
+				4A72E408BFF162FE5AA12E8A,
+				D3FBAECBB4D2EC0C8AA55E53,
+				91FFDA94B76B7B8C8F604502,
+				CF382FBC75EA771C65297A45,
+				69CCF34A53E209976C21403B,
+				8B707FB3D4E7AEAAE4763AEC,
+				3E27369167838A41EAD21CF9,
+			);
+			sourceTree = "<group>";
+		};
+		3E27369167838A41EAD21CF9 = {
+			isa = PBXGroup;
+			children = (
+				0832C0A3D4929451BF65488B,
+				664567B4A38D7B35FF1B055A,
+				31B692576F2A6C0FFB19150F,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		636AF0BAE64FA8ED2856517D /* TimbreRemote */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = AD5135CECC82937A0D0C800F;
+			buildPhases = (
+				48A267CC8A92A5CF558527FF,
+				6214445FB6A4226C119BCFEB,
+				F3B192546587DDC3A193681F,
+				2D2605724B353A424B22B6DB,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				762F23CAFBFDDBBB99E1607E,
+			);
+			fileSystemSynchronizedGroups = (
+				8458E6079FA2580BE87AB0F1,
+			);
+			name = TimbreRemote;
+			packageProductDependencies = (
+				E3649F42CA6FA407E39201E9,
+				B1A648F5A9008B6CA2A24AA8,
+			);
+			productName = TimbreRemote;
+			productReference = 0832C0A3D4929451BF65488B;
+			productType = "com.apple.product-type.application";
+		};
+		B1591670FF7672636576B36C /* TimbreRemoteUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D23B9FE26DB6183602E948F4;
+			buildPhases = (
+				4203E6CF55A2A8608B5955D8,
+				D40D9BD5077DDCF203029425,
+				16BDF674F964090360995B5F,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				79FDF74C691EB67121305951,
+			);
+			fileSystemSynchronizedGroups = (
+				D3FBAECBB4D2EC0C8AA55E53,
+			);
+			name = TimbreRemoteUITests;
+			packageProductDependencies = (
+			);
+			productName = TimbreRemoteUITests;
+			productReference = 31B692576F2A6C0FFB19150F;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+		D9D2683DB9825647F536EBC2 /* TimbreWidgets */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 57F7DBA1F62FAF5FB3EAA707;
+			buildPhases = (
+				5A8A6157A846BABD9E2DE50A,
+				B85EC28886DB060944EC98C7,
+				55E4F181D8F6D37F9B0ED9D0,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				4A72E408BFF162FE5AA12E8A,
+			);
+			name = TimbreWidgets;
+			packageProductDependencies = (
+				226C2B63C0697F673D552264,
+				C5F53406752BE2E9BA82D4A4,
+			);
+			productName = TimbreWidgets;
+			productReference = 664567B4A38D7B35FF1B055A;
+			productType = "com.apple.product-type.app-extension";
+		};
+		ED7D56A17EBD6C7FF5558A20 = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2700;
+				LastUpgradeCheck = 2700;
+				TargetAttributes = {
+					636AF0BAE64FA8ED2856517D = { CreatedOnToolsVersion = 27.0; };
+					D9D2683DB9825647F536EBC2 = { CreatedOnToolsVersion = 27.0; };
+					B1591670FF7672636576B36C = { CreatedOnToolsVersion = 27.0; TestTargetID = 636AF0BAE64FA8ED2856517D; };
+				};
+			};
+			buildConfigurationList = EB25380B266B53364A70E970;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = D430C315A95A126668BABDE2;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				13EBF5A221A3A9D3D4BDB37E,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 3E27369167838A41EAD21CF9;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				636AF0BAE64FA8ED2856517D,
+				D9D2683DB9825647F536EBC2,
+				B1591670FF7672636576B36C,
+			);
+		};
+		F3B192546587DDC3A193681F = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		55E4F181D8F6D37F9B0ED9D0 = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		16BDF674F964090360995B5F = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		48A267CC8A92A5CF558527FF = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		5A8A6157A846BABD9E2DE50A = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		4203E6CF55A2A8608B5955D8 = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		762F23CAFBFDDBBB99E1607E = {
+			isa = PBXTargetDependency;
+			target = D9D2683DB9825647F536EBC2;
+			targetProxy = D6DEE4CC93F3AD797018CC3F;
+		};
+		79FDF74C691EB67121305951 = {
+			isa = PBXTargetDependency;
+			target = 636AF0BAE64FA8ED2856517D;
+			targetProxy = E6A06CE1D8E4EB9A6A04CB52;
+		};
+		B38262B3FE7FADDBCB5E6B08 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_NO_COMMON_BLOCKS = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 6.0;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_TESTABILITY = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				ONLY_ACTIVE_ARCH = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		DE54936F0E82E3B89804DAFF /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_NO_COMMON_BLOCKS = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 6.0;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		8A9FADE1A7C13121E85169E1 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = TimbreRemote.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = Timbre;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = app.timbre.remote;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		9425C60D27830BFC628C407B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = TimbreRemote.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = Timbre;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = app.timbre.remote;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		1A8A43C20F3C43E205931307 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = TimbreWidgets.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "TimbreWidgets-Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = Timbre;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @executable_path/../../Frameworks";
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = app.timbre.remote.widgets;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		299993E44DCCDD9C6F326DB1 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = TimbreWidgets.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "TimbreWidgets-Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = Timbre;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @executable_path/../../Frameworks";
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = app.timbre.remote.widgets;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		F3778558560A14803E3462ED /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = app.timbre.remote.uitests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_TARGET_NAME = TimbreRemote;
+			};
+			name = Debug;
+		};
+		15617CBEBD06D83AEF42E5FC /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = app.timbre.remote.uitests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_TARGET_NAME = TimbreRemote;
+			};
+			name = Release;
+		};
+		EB25380B266B53364A70E970 = { isa = XCConfigurationList; buildConfigurations = (B38262B3FE7FADDBCB5E6B08, DE54936F0E82E3B89804DAFF, ); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+		AD5135CECC82937A0D0C800F = { isa = XCConfigurationList; buildConfigurations = (8A9FADE1A7C13121E85169E1, 9425C60D27830BFC628C407B, ); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+		57F7DBA1F62FAF5FB3EAA707 = { isa = XCConfigurationList; buildConfigurations = (1A8A43C20F3C43E205931307, 299993E44DCCDD9C6F326DB1, ); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+		D23B9FE26DB6183602E948F4 = { isa = XCConfigurationList; buildConfigurations = (F3778558560A14803E3462ED, 15617CBEBD06D83AEF42E5FC, ); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+		13EBF5A221A3A9D3D4BDB37E = { isa = XCLocalSwiftPackageReference; relativePath = ..; };
+		E3649F42CA6FA407E39201E9 = { isa = XCSwiftPackageProductDependency; productName = TimbreRemoteKit; };
+		B1A648F5A9008B6CA2A24AA8 = { isa = XCSwiftPackageProductDependency; productName = TimbreDesign; };
+		226C2B63C0697F673D552264 = { isa = XCSwiftPackageProductDependency; productName = TimbreRemoteKit; };
+		C5F53406752BE2E9BA82D4A4 = { isa = XCSwiftPackageProductDependency; productName = TimbreDesign; };
+	};
+	rootObject = ED7D56A17EBD6C7FF5558A20;
+}

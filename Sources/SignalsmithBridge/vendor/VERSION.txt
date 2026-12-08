@@ -1,0 +1,6 @@
+Signalsmith Stretch 1.4.0 (https://github.com/Signalsmith-Audio/signalsmith-stretch) and Signalsmith Linear 0.6.4 (https://github.com/Signalsmith-Audio/linear), both MIT. linear-xsimd-dispatch.cpp, tests and tooling are left out.
+
+signalsmith-stretch.h is modified for Timbre (each change is commented in place):
+- pitch accuracy: the phase-advance prediction is rotated at the exact fractional bin, spectral peaks are located by their phase advance, the frequency map holds each peak's shift across its main lobe, and long vertical phase links skip bins shifted differently (together these keep bass notes in tune to within a cent, instead of up to ~40 cents off);
+- formants: an optional "true envelope" estimate (Röbel & Rodet 2005) with a pitch-adaptive order (setFormantTrueEnvelope).
+The Signalsmith Linear headers are unmodified.

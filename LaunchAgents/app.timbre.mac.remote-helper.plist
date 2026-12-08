@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<!-- Keeps iPhone Remote reachable after Timbre is quit (registered while iPhone Remote is on). -->
+	<key>Label</key><string>app.timbre.mac.remote-helper</string>
+	<key>BundleProgram</key><string>Contents/Library/LoginItems/Timbre Remote Helper.app/Contents/MacOS/TimbreHelper</string>
+	<key>RunAtLoad</key><true/>
+	<key>KeepAlive</key><true/>
+	<key>LimitLoadToSessionType</key><string>Aqua</string>
+	<key>ProcessType</key><string>Background</string>
+</dict>
+</plist>
